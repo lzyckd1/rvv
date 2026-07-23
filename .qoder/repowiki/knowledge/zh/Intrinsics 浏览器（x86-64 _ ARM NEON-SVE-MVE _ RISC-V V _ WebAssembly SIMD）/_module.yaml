@@ -1,0 +1,17 @@
+schema_version: 1
+module_path: ""
+title: Intrinsics 浏览器（x86-64 / ARM NEON-SVE-MVE / RISC-V V / WebAssembly SIMD）
+scope:
+    - arch/
+    - scripts/
+    - .gitignore
+    - README.md
+    - index.html
+    - main.js
+    - makefile
+    - pako.min.js
+    - style.css
+    - LICENSE
+source_files: []
+depends_on: []
+related_to: []

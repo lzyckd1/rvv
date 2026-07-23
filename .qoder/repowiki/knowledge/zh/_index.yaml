@@ -1,0 +1,25 @@
+# 知识卡导出索引文件
+schema_version: 1
+locale: zh-CN
+branch: master
+nodes_managed: true
+exported_at: "2026-07-23T06:10:37Z"
+modules:
+    "":
+        dir_name: Intrinsics 浏览器（x86-64 _ ARM NEON-SVE-MVE _ RISC-V V _ WebAssembly SIMD）
+        title: Intrinsics 浏览器（x86-64 / ARM NEON-SVE-MVE / RISC-V V / WebAssembly SIMD）
+        scope:
+            - arch/
+            - scripts/
+            - .gitignore
+            - README.md
+            - index.html
+            - main.js
+            - makefile
+            - pako.min.js
+            - style.css
+            - LICENSE
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
